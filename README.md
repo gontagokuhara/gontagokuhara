@@ -3,7 +3,7 @@
  ﹣﹣ he ╱ him ₊ system + fictionkin
  wasian , 17yrs ⎯⠀⠀🐛 .
  
- ════════════════════════════════════
+ ════════════════════
  
 - do not be afraid to approach me or C + H 
 
@@ -12,4 +12,4 @@
 - my ponytown refreshes every 20 minutes on my mobile device if i disappear that is why
 
 
-════════════════════════════════════
+ ════════════════════
